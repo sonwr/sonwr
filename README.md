@@ -49,6 +49,7 @@ If you’re into **multi-agent orchestration**, **governance that compiles**, **
 - 🛰️ **[ops-sentinel](https://github.com/sonwr/ops-sentinel)** — Operational intelligence toolkit for agent-native services with status grading and fast diagnostics. *(personal)*
 
 **🧪 Open Research & Protocols**
+- 🔬 **[physical-sim-lab](https://github.com/MosslandOpenDevs/physical-sim-lab)** — Reproducible OpenUSD rigid-body physics experiments, starting with a drop test validated in MuJoCo. *(MosslandOpenDevs)*
 - 💸 **[open-sde](https://github.com/MosslandOpenDevs/open-sde)** — Software Defined Economy: agent-native, reality-anchored economic systems with constraints & accountability. *(MosslandOpenDevs)*
 - 🏢 **[open-sdb](https://github.com/MosslandOpenDevs/open-sdb)** — Software Defined Buildings: closing the loop across CAD/BIM/BEM → autonomous Physical AI control. *(MosslandOpenDevs)*
 - 🤖 **[MossCoinForMachine](https://github.com/MosslandOpenDevs/MossCoinForMachine)** — Machine-to-machine (M2M) economy protocols enabling autonomous agents and Physical AI to transact natively. *(MosslandOpenDevs)*
