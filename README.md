@@ -4,8 +4,6 @@ Founder of [Mossland](https://www.moss.land). Based in Seoul, working across Sin
 
 I build multi-agent systems and the parts that make them hold up in real use: orchestration, evaluation, failure recovery, and links to the physical world through vision and sensors. Most of the work is open source under [MosslandOpenDevs](https://github.com/MosslandOpenDevs).
 
-**Working with:** Python · TypeScript · Node.js · Next.js · Claude and other LLM APIs · MCP · ONNX Runtime · Solidity
-
 ---
 
 ### Agents and orchestration
